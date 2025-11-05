@@ -22,6 +22,11 @@ Systems administrator with over 7+ years of experience and extensive knowledge o
 #### Technical Skills:
 - **Operating System:** RHEL/CentOS 6.x and 7.x, FreeBSD 9 and 10, Windows 2003/2008/2008 R2 and 2012/2012 R2
 - **Networking:** SAMBA, TCP/IP, DHCP, Cisco, Layer2 and 3 Switches, Wireless controllers and access points, Routers, SSH, FTP, LAN/WAN, VLAN, MPLS Networks or T1 circuits, Riverbed Steelhead WAN Optimization.
+**Cloud Products:** 
+- **AWS compute:** - Amazon EC2, AWS Lambda,AWS EKS, AWS ECS, AWS Elastic Beanstalk
+- **AWS Storage:** - AWS EBS, AWS S3, AWS EFS, AWS S3 Glacier 
+- **AWS Databases:** - Amazon RDS, Amazon DynamoDB, Amazon Redshift, Amazon Aurora
+- **Scaling and Monitoring:** - Elastic Load Balancing, Amazon CloudWatch, Amazon EC2 Auto Scaling, Cloud Architecture.
 - **Server:** Apache, Postfix/Dovecote mail , LAMP Stack, Wiki, MySQL and MariaDB, Nagios, DNS, DHCP, LDAP/OpenLDAP, SMTP, AD, Password server, Samba, SSH , and FTP,  Prime Infrastructure 2.0,  Exchange servers.
 - **Scripting language** Bash Shell, Python
 - **Installation and Configuration** Ansible, Nagios System Monitoring, Apache/Nginx, FreeIPA, HAProxy load balancer, PHPMyAdmin, PXE Boot, Jenkins, Git, Kubernetes Desktop, Mirrror/REPO, LDAP, 389, HTTP, FTP, NFS, LVM,  EMC SAN (Clirion CX300 and CX600, VNX5300). 
