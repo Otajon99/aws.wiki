@@ -31,6 +31,7 @@ Systems administrator with over 7+ years of experience and extensive knowledge o
 > - **Scaling and Monitoring:** - Elastic Load Balancing, Amazon CloudWatch, Amazon EC2 Auto Scaling, Cloud Architecture.
 - **Server:** Apache, Postfix/Dovecote mail , LAMP Stack, Wiki, MySQL and MariaDB, Nagios, DNS, DHCP, LDAP/OpenLDAP, SMTP, AD, Password server, Samba, SSH , and FTP,  Prime Infrastructure 2.0,  Exchange servers.
 - **Scripting language** Bash Shell, Python
+- **Web Devolopment:** HTML,CSS,JavaScript 
 - **Installation and Configuration** Ansible, Nagios System Monitoring, Apache/Nginx, FreeIPA, HAProxy load balancer, PHPMyAdmin, PXE Boot, Jenkins, Git, Kubernetes Desktop, Mirrror/REPO, LDAP, 389, HTTP, FTP, NFS, LVM,  EMC SAN (Clirion CX300 and CX600, VNX5300). 
 - **Hardware:** IBM System X series, Lenovo Think Servers RD series, HP-DL and G series, Dell PowerEdge series. Storage administration: RAID arrays, SAN (EMC, NETapp), NAS.
 - **Database:** MySQL, SQL
