@@ -18,7 +18,7 @@ Systems administrator with over 7+ years of experience and extensive knowledge o
 2015-2018
 - Inha University in Tashkent 
 (Bachalar's degree on Computer Science and Engineering)
-2018-
+
 - Ziyotek Institute of Technology 
 (DevOps Engineering)
 2025-2026
