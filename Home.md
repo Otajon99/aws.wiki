@@ -22,7 +22,8 @@ Systems administrator with over 7+ years of experience and extensive knowledge o
 #### Technical Skills:
 - **Operating System:** RHEL/CentOS 6.x and 7.x, FreeBSD 9 and 10, Windows 2003/2008/2008 R2 and 2012/2012 R2
 - **Networking:** SAMBA, TCP/IP, DHCP, Cisco, Layer2 and 3 Switches, Wireless controllers and access points, Routers, SSH, FTP, LAN/WAN, VLAN, MPLS Networks or T1 circuits, Riverbed Steelhead WAN Optimization.
-**Cloud Products:** 
+- **Cloud Products:**
+- ** Networking and Content Delivery** - Amazon VPC, Route 53, CloudFront 
 - **AWS compute:** - Amazon EC2, AWS Lambda,AWS EKS, AWS ECS, AWS Elastic Beanstalk
 - **AWS Storage:** - AWS EBS, AWS S3, AWS EFS, AWS S3 Glacier 
 - **AWS Databases:** - Amazon RDS, Amazon DynamoDB, Amazon Redshift, Amazon Aurora
