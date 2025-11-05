@@ -22,3 +22,5 @@ Systems administrator with over 5 years of experience and extensive knowledge of
 - Ziyotek Institute of Technology 
 (DevOps Engineering)
 2025-2026
+
+#### Technical Schills:
