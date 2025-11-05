@@ -23,4 +23,5 @@ Systems administrator with over 5 years of experience and extensive knowledge of
 (DevOps Engineering)
 2025-2026
 
-#### Technical Schills:
+#### Technical Skills:
+- **Operating System:** RHEL/CentOS 6.x and 7.x, FreeBSD 9 and 10, Windows 2003/2008/2008 R2 and 2012/2012 R2
