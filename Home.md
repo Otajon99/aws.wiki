@@ -1,5 +1,5 @@
 
-<img width="601" height="601" alt="aws-cloud-quest-cloud-practitioner-training-badge" src="https://github.com/user-attachments/assets/04b9812f-e43f-4ef8-bd59-34d47a240987" />
+<img width="60" height="60" alt="aws-cloud-quest-cloud-practitioner-training-badge" src="https://github.com/user-attachments/assets/04b9812f-e43f-4ef8-bd59-34d47a240987" />
 
 
 ### Otajon Burkhonov
