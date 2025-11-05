@@ -20,7 +20,7 @@ Systems administrator with over 7+ years of experience and extensive knowledge o
 2025-2026
 
 #### Technical Skills:
-- **Operating System:** RHEL/CentOS 6.x and 7.x, FreeBSD 9 and 10, Windows 2003/2008/2008 R2 and 2012/2012 R2
+- **Operating System:** RHEL/CentOS 6.x and 7.x, FreeBSD 9 and 10, Windows 2003/2008/2008 R2 and 2012/2012 R2, Mac’s MacBook Pro 2 GHz Quad-Core Intel Core i5
 - **Networking:** SAMBA, TCP/IP, DHCP, Cisco, Layer2 and 3 Switches, Wireless controllers and access points, Routers, SSH, FTP, LAN/WAN, VLAN, MPLS Networks or T1 circuits, Riverbed Steelhead WAN Optimization.
 - **Cloud Products:** AWS, Azure, GCP
 > - **AI:** - **Amazon SageMaker, Amazon Bedrock:** Amazon Titan, Nova, Meta
