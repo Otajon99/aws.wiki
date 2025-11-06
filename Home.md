@@ -10,7 +10,7 @@ Systems administrator with over 7+ years of experience and extensive knowledge o
 #### Education:
 
 - Karakul Academic Lyceum of Bukhara State University 
-__(Information Technology and Exact Sciences)__
+_ _(Information Technology and Exact Sciences)_ _
 2015-2018
 - Inha University in Tashkent 
 (Bachalar's degree on Computer Science and Engineering)
