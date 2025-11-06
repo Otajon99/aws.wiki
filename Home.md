@@ -29,7 +29,7 @@ _ _(DevOps Engineering)
 > - **AWS Storage:** - AWS EBS, AWS S3, AWS EFS, AWS S3 Glacier 
 > - **AWS Databases:** - Amazon RDS, Amazon DynamoDB, Amazon Redshift, Amazon Aurora
 > - **Scaling and Monitoring:** - Elastic Load Balancing, Amazon CloudWatch, Amazon EC2 Auto Scaling, Cloud Architecture.
-- **Server:** Apache, Postfix/Dovecote mail , LAMP Stack, Wiki, MySQL and MariaDB, Nagios, DNS, DHCP, LDAP/OpenLDAP, SMTP, AD, Password server, Samba, SSH , and FTP,  Prime Infrastructure 2.0,  Exchange servers.
+- **Server:** _ _Apache, Postfix/Dovecote mail , LAMP Stack, Wiki, MySQL and MariaDB, Nagios, DNS, DHCP, LDAP/OpenLDAP, SMTP, AD, Password server, Samba, SSH , and FTP,  Prime Infrastructure 2.0,  Exchange servers._ _
 - **Scripting and Devolopment:** _ _Bash Shell, Python,HTML,CSS,JavaScript_ _
 - **Installation and Configuration** _ _Ansible, Nagios System Monitoring, Apache/Nginx, FreeIPA, HAProxy load balancer, PHPMyAdmin, PXE Boot, Jenkins, Git, Kubernetes Desktop, Mirrror/REPO, LDAP, 389, HTTP, FTP, NFS, LVM,  EMC SAN (Clirion CX300 and CX600, VNX5300)._ _
 - **Hardware:** _ _IBM System X series, Lenovo Think Servers RD series, HP-DL and G series, Dell PowerEdge series. Storage administration: RAID arrays, SAN (EMC, NETapp), NAS._ _
