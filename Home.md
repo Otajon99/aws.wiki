@@ -11,13 +11,13 @@ Systems administrator with over 7+ years of experience and extensive knowledge o
 
 - Karakul Academic Lyceum of Bukhara State University 
 _ _(Information Technology and Exact Sciences)
-2015-2018_ _
+2015-2018_
 - Inha University in Tashkent 
-_ _(Bachalar's degree on Computer Science and Engineering)_ _
+_ _(Bachalar's degree on Computer Science and Engineering)_
 
 - Ziyotek Institute of Technology 
 _ _(DevOps Engineering)
-2025-2026_ _
+2025-2026_
 
 #### Technical Skills:
 - **Operating System:** RHEL/CentOS 6.x and 7.x, FreeBSD 9 and 10, Windows 2003/2008/2008 R2 and 2012/2012 R2, Mac’s MacBook Pro 2 GHz Quad-Core Intel Core i5
